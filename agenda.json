@@ -1,0 +1,23 @@
+{
+  "inicio": "2026-12-01",
+  "entradas": [
+    {
+      "fecha": "2026-12-01",
+      "titulo": "Cala de Aguas Verdes",
+      "texto": "Un rincón tranquilo para empezar la semana.",
+      "imagen": "cala.jpg"
+    },
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Roque Nublo",
+      "texto": "Mejor al amanecer.",
+      "imagen": "roque.jpg"
+    },
+    {
+      "fecha": "2026-12-03",
+      "titulo": "Faro de Maspalomas",
+      "texto": "Prueba",
+      "imagen": "faro.jpg"
+    }
+  ]
+}
