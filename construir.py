@@ -5,7 +5,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from PIL import Image, ImageOps
 
-BASE_URL = 'https://TU_USUARIO.github.io/6767-k724venus'
+BASE_URL = 'https://barijanisnotreal.github.io/6767-k724venus'
 REPO = Path(__file__).parent
 W, H = 1080, 540  # relación 2:1, ideal para un widget 4x2
 
