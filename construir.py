@@ -7,7 +7,7 @@ from PIL import Image, ImageOps
 
 BASE_URL = 'https://barijanisnotreal.github.io/6767-k724venus'
 REPO = Path(__file__).parent
-W, H = 1080, 540  # relación 2:1, ideal para un widget 4x2
+W, H = 540, 540  # relación 1:1, ideal para un widget 2x2
 
 def main():
     agenda = json.loads((REPO / 'agenda.json').read_text(encoding='utf-8'))
