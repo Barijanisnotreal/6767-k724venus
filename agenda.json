@@ -1,5 +1,7 @@
 {
   "inicio": "2026-12-01",
+  "color_tarjeta": "red",
+  "esquinas_transparentes": false,
   "entradas": [
     {
       "fecha": "2026-12-01",
@@ -42,6 +44,4794 @@
       "titulo": "",
       "texto": "",
       "imagen": "imagen3.jpg"
+    },
+    {
+      "_dia": "domingo 20 de diciembre de 2026",
+      "fecha": "2026-12-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "La vida es aquello que te va sucediendo mientras te empeñas en hacer otros planes.",
+        "subtitulo": "John Lennon",
+        "color": "red"
+      }
+    },
+    {
+      "_dia": "lunes 21 de diciembre de 2026",
+      "fecha": "2026-12-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Lunes. Otra vez.\nNadie me avisó.",
+        "subtitulo": "— Tu cerebro, 7:00 a. m.",
+        "color": "slateblue"
+      }
+    },
+    {
+      "_dia": "martes 22 de diciembre de 2026",
+      "fecha": "2026-12-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Caminante, no hay camino, se hace camino al andar.",
+        "subtitulo": "Antonio Machado",
+        "color": "#2E7D32"
+      }
+    },
+    {
+      "_dia": "miércoles 23 de diciembre de 2026",
+      "fecha": "2026-12-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Lo esencial es invisible a los ojos.",
+        "subtitulo": "Antoine de Saint-Exupéry, El principito",
+        "color": "#F57C00"
+      }
+    },
+    {
+      "_dia": "jueves 24 de diciembre de 2026",
+      "fecha": "2026-12-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Mi dieta empieza el 7 de enero.\nHoy hay turrón.",
+        "subtitulo": "— Yo, todos los años",
+        "color": "red"
+      }
+    },
+    {
+      "_dia": "viernes 25 de diciembre de 2026",
+      "fecha": "2026-12-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Honraré la Navidad en mi corazón y procuraré conservarla todo el año.",
+        "subtitulo": "Charles Dickens, Cuento de Navidad",
+        "color": "#B71C1C"
+      }
+    },
+    {
+      "_dia": "sábado 26 de diciembre de 2026",
+      "fecha": "2026-12-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Estado actual:\n40 % persona,\n60 % polvorón.",
+        "subtitulo": "Actualizando sistema…",
+        "color": "#8D6E63"
+      }
+    },
+    {
+      "_dia": "domingo 27 de diciembre de 2026",
+      "fecha": "2026-12-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "La imaginación es más importante que el conocimiento.",
+        "subtitulo": "Albert Einstein",
+        "color": "#5E35B1"
+      }
+    },
+    {
+      "_dia": "lunes 28 de diciembre de 2026",
+      "fecha": "2026-12-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Hoy no te creas nada.\nNi esta tarjeta.",
+        "subtitulo": "Feliz día de los Inocentes",
+        "color": "#00897B"
+      }
+    },
+    {
+      "_dia": "martes 29 de diciembre de 2026",
+      "fecha": "2026-12-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Solo sé que no sé nada.",
+        "subtitulo": "Sócrates",
+        "color": "#455A64"
+      }
+    },
+    {
+      "_dia": "miércoles 30 de diciembre de 2026",
+      "fecha": "2026-12-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Lo que no me mata me hace más fuerte.",
+        "subtitulo": "Friedrich Nietzsche",
+        "color": "#6D4C41"
+      }
+    },
+    {
+      "_dia": "jueves 31 de diciembre de 2026",
+      "fecha": "2026-12-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Propósito para 2027:\ncumplir los de 2026.",
+        "subtitulo": "Feliz Nochevieja",
+        "color": "#C9A227"
+      }
+    },
+    {
+      "_dia": "viernes 1 de enero de 2027",
+      "fecha": "2027-01-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Año nuevo, yo nuevo.\nBueno, mañana.",
+        "subtitulo": "— 1 de enero, 14:00 h",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "_dia": "sábado 2 de enero de 2027",
+      "fecha": "2027-01-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Ningún hombre se baña dos veces en el mismo río.",
+        "subtitulo": "Heráclito",
+        "color": "#0277BD"
+      }
+    },
+    {
+      "_dia": "domingo 3 de enero de 2027",
+      "fecha": "2027-01-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "El que lee mucho y anda mucho, ve mucho y sabe mucho.",
+        "subtitulo": "Miguel de Cervantes",
+        "color": "#7B1FA2"
+      }
+    },
+    {
+      "_dia": "lunes 4 de enero de 2027",
+      "fecha": "2027-01-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "No es procrastinar.\nEs dejar madurar las ideas.",
+        "subtitulo": "— Filosofía de sofá",
+        "color": "#FF7043"
+      }
+    },
+    {
+      "_dia": "martes 5 de enero de 2027",
+      "fecha": "2027-01-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Queridos Reyes Magos:\neste año he sido… razonablemente bueno.",
+        "subtitulo": "Firmado: yo",
+        "color": "#1565C0"
+      }
+    },
+    {
+      "_dia": "miércoles 6 de enero de 2027",
+      "fecha": "2027-01-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Lo importante es el detalle.\nPero el regalo también.",
+        "subtitulo": "Feliz Día de Reyes",
+        "color": "#AD1457"
+      }
+    },
+    {
+      "_dia": "jueves 7 de enero de 2027",
+      "fecha": "2027-01-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Pienso, luego existo.",
+        "subtitulo": "René Descartes",
+        "color": "#37474F"
+      }
+    },
+    {
+      "_dia": "viernes 8 de enero de 2027",
+      "fecha": "2027-01-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Mi plan para el finde: nada.\nY lo pienso cumplir.",
+        "subtitulo": "— Ambición máxima",
+        "color": "#43A047"
+      }
+    },
+    {
+      "_dia": "sábado 9 de enero de 2027",
+      "fecha": "2027-01-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Hay que tener todavía caos dentro de sí para poder dar a luz una estrella danzarina.",
+        "subtitulo": "Friedrich Nietzsche",
+        "color": "#3949AB"
+      }
+    },
+    {
+      "_dia": "domingo 10 de enero de 2027",
+      "fecha": "2027-01-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Ser o no ser, esa es la cuestión.",
+        "subtitulo": "William Shakespeare, Hamlet",
+        "color": "#6A1B9A"
+      }
+    },
+    {
+      "_dia": "lunes 11 de enero de 2027",
+      "fecha": "2027-01-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Hoy me he levantado con ganas de…\nvolver a acostarme.",
+        "subtitulo": "— Lunes, otra vez",
+        "color": "#5C6BC0"
+      }
+    },
+    {
+      "_dia": "martes 12 de enero de 2027",
+      "fecha": "2027-01-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Somos lo que hacemos repetidamente.",
+        "subtitulo": "Will Durant, sobre Aristóteles",
+        "color": "#00838F"
+      }
+    },
+    {
+      "_dia": "miércoles 13 de enero de 2027",
+      "fecha": "2027-01-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "La vida no es la que uno vivió, sino la que uno recuerda y cómo la recuerda para contarla.",
+        "subtitulo": "Gabriel García Márquez",
+        "color": "#EF6C00"
+      }
+    },
+    {
+      "_dia": "jueves 14 de enero de 2027",
+      "fecha": "2027-01-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Bebo café para hacer cosas.\nHago cosas para pagar el café.",
+        "subtitulo": "— El ciclo de la vida",
+        "color": "#795548"
+      }
+    },
+    {
+      "_dia": "viernes 15 de enero de 2027",
+      "fecha": "2027-01-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Pies, ¿para qué los quiero si tengo alas para volar?",
+        "subtitulo": "Frida Kahlo",
+        "color": "#D81B60"
+      }
+    },
+    {
+      "_dia": "sábado 16 de enero de 2027",
+      "fecha": "2027-01-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "El que no arriesga no gana.",
+        "subtitulo": "Refrán popular",
+        "color": "#F9A825"
+      }
+    },
+    {
+      "_dia": "domingo 17 de enero de 2027",
+      "fecha": "2027-01-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Domingo: ese día en que descansas pensando en el lunes.",
+        "subtitulo": "— Ansiedad dominical",
+        "color": "#546E7A"
+      }
+    },
+    {
+      "_dia": "lunes 18 de enero de 2027",
+      "fecha": "2027-01-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "Ayer es historia, mañana es un misterio, pero hoy es un regalo.",
+        "subtitulo": "Maestro Oogway, Kung Fu Panda",
+        "color": "#2E7D32"
+      }
+    },
+    {
+      "_dia": "martes 19 de enero de 2027",
+      "fecha": "2027-01-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 20 de enero de 2027",
+      "fecha": "2027-01-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 21 de enero de 2027",
+      "fecha": "2027-01-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 22 de enero de 2027",
+      "fecha": "2027-01-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 23 de enero de 2027",
+      "fecha": "2027-01-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 24 de enero de 2027",
+      "fecha": "2027-01-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 25 de enero de 2027",
+      "fecha": "2027-01-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 26 de enero de 2027",
+      "fecha": "2027-01-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 27 de enero de 2027",
+      "fecha": "2027-01-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 28 de enero de 2027",
+      "fecha": "2027-01-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 29 de enero de 2027",
+      "fecha": "2027-01-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 30 de enero de 2027",
+      "fecha": "2027-01-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 31 de enero de 2027",
+      "fecha": "2027-01-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 1 de febrero de 2027",
+      "fecha": "2027-02-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 2 de febrero de 2027",
+      "fecha": "2027-02-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 3 de febrero de 2027",
+      "fecha": "2027-02-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 4 de febrero de 2027",
+      "fecha": "2027-02-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 5 de febrero de 2027",
+      "fecha": "2027-02-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 6 de febrero de 2027",
+      "fecha": "2027-02-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 7 de febrero de 2027",
+      "fecha": "2027-02-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 8 de febrero de 2027",
+      "fecha": "2027-02-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 9 de febrero de 2027",
+      "fecha": "2027-02-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 10 de febrero de 2027",
+      "fecha": "2027-02-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 11 de febrero de 2027",
+      "fecha": "2027-02-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 12 de febrero de 2027",
+      "fecha": "2027-02-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 13 de febrero de 2027",
+      "fecha": "2027-02-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 14 de febrero de 2027",
+      "fecha": "2027-02-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 15 de febrero de 2027",
+      "fecha": "2027-02-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 16 de febrero de 2027",
+      "fecha": "2027-02-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 17 de febrero de 2027",
+      "fecha": "2027-02-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 18 de febrero de 2027",
+      "fecha": "2027-02-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 19 de febrero de 2027",
+      "fecha": "2027-02-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 20 de febrero de 2027",
+      "fecha": "2027-02-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 21 de febrero de 2027",
+      "fecha": "2027-02-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 22 de febrero de 2027",
+      "fecha": "2027-02-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 23 de febrero de 2027",
+      "fecha": "2027-02-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 24 de febrero de 2027",
+      "fecha": "2027-02-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 25 de febrero de 2027",
+      "fecha": "2027-02-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 26 de febrero de 2027",
+      "fecha": "2027-02-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 27 de febrero de 2027",
+      "fecha": "2027-02-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 28 de febrero de 2027",
+      "fecha": "2027-02-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 1 de marzo de 2027",
+      "fecha": "2027-03-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 2 de marzo de 2027",
+      "fecha": "2027-03-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 3 de marzo de 2027",
+      "fecha": "2027-03-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 4 de marzo de 2027",
+      "fecha": "2027-03-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 5 de marzo de 2027",
+      "fecha": "2027-03-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 6 de marzo de 2027",
+      "fecha": "2027-03-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 7 de marzo de 2027",
+      "fecha": "2027-03-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 8 de marzo de 2027",
+      "fecha": "2027-03-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 9 de marzo de 2027",
+      "fecha": "2027-03-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 10 de marzo de 2027",
+      "fecha": "2027-03-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 11 de marzo de 2027",
+      "fecha": "2027-03-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 12 de marzo de 2027",
+      "fecha": "2027-03-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 13 de marzo de 2027",
+      "fecha": "2027-03-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 14 de marzo de 2027",
+      "fecha": "2027-03-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 15 de marzo de 2027",
+      "fecha": "2027-03-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 16 de marzo de 2027",
+      "fecha": "2027-03-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 17 de marzo de 2027",
+      "fecha": "2027-03-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 18 de marzo de 2027",
+      "fecha": "2027-03-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 19 de marzo de 2027",
+      "fecha": "2027-03-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 20 de marzo de 2027",
+      "fecha": "2027-03-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 21 de marzo de 2027",
+      "fecha": "2027-03-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 22 de marzo de 2027",
+      "fecha": "2027-03-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 23 de marzo de 2027",
+      "fecha": "2027-03-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 24 de marzo de 2027",
+      "fecha": "2027-03-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 25 de marzo de 2027",
+      "fecha": "2027-03-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 26 de marzo de 2027",
+      "fecha": "2027-03-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 27 de marzo de 2027",
+      "fecha": "2027-03-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 28 de marzo de 2027",
+      "fecha": "2027-03-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 29 de marzo de 2027",
+      "fecha": "2027-03-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 30 de marzo de 2027",
+      "fecha": "2027-03-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 31 de marzo de 2027",
+      "fecha": "2027-03-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 1 de abril de 2027",
+      "fecha": "2027-04-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 2 de abril de 2027",
+      "fecha": "2027-04-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 3 de abril de 2027",
+      "fecha": "2027-04-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 4 de abril de 2027",
+      "fecha": "2027-04-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 5 de abril de 2027",
+      "fecha": "2027-04-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 6 de abril de 2027",
+      "fecha": "2027-04-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 7 de abril de 2027",
+      "fecha": "2027-04-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 8 de abril de 2027",
+      "fecha": "2027-04-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 9 de abril de 2027",
+      "fecha": "2027-04-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 10 de abril de 2027",
+      "fecha": "2027-04-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 11 de abril de 2027",
+      "fecha": "2027-04-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 12 de abril de 2027",
+      "fecha": "2027-04-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 13 de abril de 2027",
+      "fecha": "2027-04-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 14 de abril de 2027",
+      "fecha": "2027-04-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 15 de abril de 2027",
+      "fecha": "2027-04-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 16 de abril de 2027",
+      "fecha": "2027-04-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 17 de abril de 2027",
+      "fecha": "2027-04-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 18 de abril de 2027",
+      "fecha": "2027-04-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 19 de abril de 2027",
+      "fecha": "2027-04-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 20 de abril de 2027",
+      "fecha": "2027-04-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 21 de abril de 2027",
+      "fecha": "2027-04-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 22 de abril de 2027",
+      "fecha": "2027-04-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 23 de abril de 2027",
+      "fecha": "2027-04-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 24 de abril de 2027",
+      "fecha": "2027-04-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 25 de abril de 2027",
+      "fecha": "2027-04-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 26 de abril de 2027",
+      "fecha": "2027-04-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 27 de abril de 2027",
+      "fecha": "2027-04-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 28 de abril de 2027",
+      "fecha": "2027-04-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 29 de abril de 2027",
+      "fecha": "2027-04-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 30 de abril de 2027",
+      "fecha": "2027-04-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 1 de mayo de 2027",
+      "fecha": "2027-05-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 2 de mayo de 2027",
+      "fecha": "2027-05-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 3 de mayo de 2027",
+      "fecha": "2027-05-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 4 de mayo de 2027",
+      "fecha": "2027-05-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 5 de mayo de 2027",
+      "fecha": "2027-05-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 6 de mayo de 2027",
+      "fecha": "2027-05-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 7 de mayo de 2027",
+      "fecha": "2027-05-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 8 de mayo de 2027",
+      "fecha": "2027-05-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 9 de mayo de 2027",
+      "fecha": "2027-05-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 10 de mayo de 2027",
+      "fecha": "2027-05-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 11 de mayo de 2027",
+      "fecha": "2027-05-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 12 de mayo de 2027",
+      "fecha": "2027-05-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 13 de mayo de 2027",
+      "fecha": "2027-05-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 14 de mayo de 2027",
+      "fecha": "2027-05-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 15 de mayo de 2027",
+      "fecha": "2027-05-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 16 de mayo de 2027",
+      "fecha": "2027-05-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 17 de mayo de 2027",
+      "fecha": "2027-05-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 18 de mayo de 2027",
+      "fecha": "2027-05-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 19 de mayo de 2027",
+      "fecha": "2027-05-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 20 de mayo de 2027",
+      "fecha": "2027-05-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 21 de mayo de 2027",
+      "fecha": "2027-05-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 22 de mayo de 2027",
+      "fecha": "2027-05-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 23 de mayo de 2027",
+      "fecha": "2027-05-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 24 de mayo de 2027",
+      "fecha": "2027-05-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 25 de mayo de 2027",
+      "fecha": "2027-05-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 26 de mayo de 2027",
+      "fecha": "2027-05-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 27 de mayo de 2027",
+      "fecha": "2027-05-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 28 de mayo de 2027",
+      "fecha": "2027-05-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 29 de mayo de 2027",
+      "fecha": "2027-05-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 30 de mayo de 2027",
+      "fecha": "2027-05-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 31 de mayo de 2027",
+      "fecha": "2027-05-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 1 de junio de 2027",
+      "fecha": "2027-06-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 2 de junio de 2027",
+      "fecha": "2027-06-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 3 de junio de 2027",
+      "fecha": "2027-06-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 4 de junio de 2027",
+      "fecha": "2027-06-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 5 de junio de 2027",
+      "fecha": "2027-06-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 6 de junio de 2027",
+      "fecha": "2027-06-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 7 de junio de 2027",
+      "fecha": "2027-06-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 8 de junio de 2027",
+      "fecha": "2027-06-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 9 de junio de 2027",
+      "fecha": "2027-06-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 10 de junio de 2027",
+      "fecha": "2027-06-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 11 de junio de 2027",
+      "fecha": "2027-06-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 12 de junio de 2027",
+      "fecha": "2027-06-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 13 de junio de 2027",
+      "fecha": "2027-06-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 14 de junio de 2027",
+      "fecha": "2027-06-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 15 de junio de 2027",
+      "fecha": "2027-06-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 16 de junio de 2027",
+      "fecha": "2027-06-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 17 de junio de 2027",
+      "fecha": "2027-06-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 18 de junio de 2027",
+      "fecha": "2027-06-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 19 de junio de 2027",
+      "fecha": "2027-06-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 20 de junio de 2027",
+      "fecha": "2027-06-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 21 de junio de 2027",
+      "fecha": "2027-06-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 22 de junio de 2027",
+      "fecha": "2027-06-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 23 de junio de 2027",
+      "fecha": "2027-06-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 24 de junio de 2027",
+      "fecha": "2027-06-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 25 de junio de 2027",
+      "fecha": "2027-06-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 26 de junio de 2027",
+      "fecha": "2027-06-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 27 de junio de 2027",
+      "fecha": "2027-06-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 28 de junio de 2027",
+      "fecha": "2027-06-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 29 de junio de 2027",
+      "fecha": "2027-06-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 30 de junio de 2027",
+      "fecha": "2027-06-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 1 de julio de 2027",
+      "fecha": "2027-07-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 2 de julio de 2027",
+      "fecha": "2027-07-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 3 de julio de 2027",
+      "fecha": "2027-07-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 4 de julio de 2027",
+      "fecha": "2027-07-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 5 de julio de 2027",
+      "fecha": "2027-07-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 6 de julio de 2027",
+      "fecha": "2027-07-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 7 de julio de 2027",
+      "fecha": "2027-07-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 8 de julio de 2027",
+      "fecha": "2027-07-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 9 de julio de 2027",
+      "fecha": "2027-07-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 10 de julio de 2027",
+      "fecha": "2027-07-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 11 de julio de 2027",
+      "fecha": "2027-07-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 12 de julio de 2027",
+      "fecha": "2027-07-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 13 de julio de 2027",
+      "fecha": "2027-07-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 14 de julio de 2027",
+      "fecha": "2027-07-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 15 de julio de 2027",
+      "fecha": "2027-07-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 16 de julio de 2027",
+      "fecha": "2027-07-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 17 de julio de 2027",
+      "fecha": "2027-07-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 18 de julio de 2027",
+      "fecha": "2027-07-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 19 de julio de 2027",
+      "fecha": "2027-07-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 20 de julio de 2027",
+      "fecha": "2027-07-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 21 de julio de 2027",
+      "fecha": "2027-07-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 22 de julio de 2027",
+      "fecha": "2027-07-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 23 de julio de 2027",
+      "fecha": "2027-07-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 24 de julio de 2027",
+      "fecha": "2027-07-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 25 de julio de 2027",
+      "fecha": "2027-07-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 26 de julio de 2027",
+      "fecha": "2027-07-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 27 de julio de 2027",
+      "fecha": "2027-07-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 28 de julio de 2027",
+      "fecha": "2027-07-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 29 de julio de 2027",
+      "fecha": "2027-07-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 30 de julio de 2027",
+      "fecha": "2027-07-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 31 de julio de 2027",
+      "fecha": "2027-07-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 1 de agosto de 2027",
+      "fecha": "2027-08-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 2 de agosto de 2027",
+      "fecha": "2027-08-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 3 de agosto de 2027",
+      "fecha": "2027-08-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 4 de agosto de 2027",
+      "fecha": "2027-08-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 5 de agosto de 2027",
+      "fecha": "2027-08-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 6 de agosto de 2027",
+      "fecha": "2027-08-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 7 de agosto de 2027",
+      "fecha": "2027-08-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 8 de agosto de 2027",
+      "fecha": "2027-08-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 9 de agosto de 2027",
+      "fecha": "2027-08-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 10 de agosto de 2027",
+      "fecha": "2027-08-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 11 de agosto de 2027",
+      "fecha": "2027-08-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 12 de agosto de 2027",
+      "fecha": "2027-08-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 13 de agosto de 2027",
+      "fecha": "2027-08-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 14 de agosto de 2027",
+      "fecha": "2027-08-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 15 de agosto de 2027",
+      "fecha": "2027-08-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 16 de agosto de 2027",
+      "fecha": "2027-08-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 17 de agosto de 2027",
+      "fecha": "2027-08-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 18 de agosto de 2027",
+      "fecha": "2027-08-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 19 de agosto de 2027",
+      "fecha": "2027-08-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 20 de agosto de 2027",
+      "fecha": "2027-08-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 21 de agosto de 2027",
+      "fecha": "2027-08-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 22 de agosto de 2027",
+      "fecha": "2027-08-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 23 de agosto de 2027",
+      "fecha": "2027-08-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 24 de agosto de 2027",
+      "fecha": "2027-08-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 25 de agosto de 2027",
+      "fecha": "2027-08-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 26 de agosto de 2027",
+      "fecha": "2027-08-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 27 de agosto de 2027",
+      "fecha": "2027-08-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 28 de agosto de 2027",
+      "fecha": "2027-08-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 29 de agosto de 2027",
+      "fecha": "2027-08-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 30 de agosto de 2027",
+      "fecha": "2027-08-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 31 de agosto de 2027",
+      "fecha": "2027-08-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 1 de septiembre de 2027",
+      "fecha": "2027-09-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 2 de septiembre de 2027",
+      "fecha": "2027-09-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 3 de septiembre de 2027",
+      "fecha": "2027-09-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 4 de septiembre de 2027",
+      "fecha": "2027-09-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 5 de septiembre de 2027",
+      "fecha": "2027-09-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 6 de septiembre de 2027",
+      "fecha": "2027-09-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 7 de septiembre de 2027",
+      "fecha": "2027-09-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 8 de septiembre de 2027",
+      "fecha": "2027-09-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 9 de septiembre de 2027",
+      "fecha": "2027-09-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 10 de septiembre de 2027",
+      "fecha": "2027-09-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 11 de septiembre de 2027",
+      "fecha": "2027-09-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 12 de septiembre de 2027",
+      "fecha": "2027-09-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 13 de septiembre de 2027",
+      "fecha": "2027-09-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 14 de septiembre de 2027",
+      "fecha": "2027-09-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 15 de septiembre de 2027",
+      "fecha": "2027-09-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 16 de septiembre de 2027",
+      "fecha": "2027-09-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 17 de septiembre de 2027",
+      "fecha": "2027-09-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 18 de septiembre de 2027",
+      "fecha": "2027-09-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 19 de septiembre de 2027",
+      "fecha": "2027-09-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 20 de septiembre de 2027",
+      "fecha": "2027-09-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 21 de septiembre de 2027",
+      "fecha": "2027-09-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 22 de septiembre de 2027",
+      "fecha": "2027-09-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 23 de septiembre de 2027",
+      "fecha": "2027-09-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 24 de septiembre de 2027",
+      "fecha": "2027-09-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 25 de septiembre de 2027",
+      "fecha": "2027-09-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 26 de septiembre de 2027",
+      "fecha": "2027-09-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 27 de septiembre de 2027",
+      "fecha": "2027-09-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 28 de septiembre de 2027",
+      "fecha": "2027-09-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 29 de septiembre de 2027",
+      "fecha": "2027-09-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 30 de septiembre de 2027",
+      "fecha": "2027-09-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 1 de octubre de 2027",
+      "fecha": "2027-10-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 2 de octubre de 2027",
+      "fecha": "2027-10-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 3 de octubre de 2027",
+      "fecha": "2027-10-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 4 de octubre de 2027",
+      "fecha": "2027-10-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 5 de octubre de 2027",
+      "fecha": "2027-10-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 6 de octubre de 2027",
+      "fecha": "2027-10-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 7 de octubre de 2027",
+      "fecha": "2027-10-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 8 de octubre de 2027",
+      "fecha": "2027-10-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 9 de octubre de 2027",
+      "fecha": "2027-10-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 10 de octubre de 2027",
+      "fecha": "2027-10-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 11 de octubre de 2027",
+      "fecha": "2027-10-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 12 de octubre de 2027",
+      "fecha": "2027-10-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 13 de octubre de 2027",
+      "fecha": "2027-10-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 14 de octubre de 2027",
+      "fecha": "2027-10-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 15 de octubre de 2027",
+      "fecha": "2027-10-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 16 de octubre de 2027",
+      "fecha": "2027-10-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 17 de octubre de 2027",
+      "fecha": "2027-10-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 18 de octubre de 2027",
+      "fecha": "2027-10-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 19 de octubre de 2027",
+      "fecha": "2027-10-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 20 de octubre de 2027",
+      "fecha": "2027-10-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 21 de octubre de 2027",
+      "fecha": "2027-10-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 22 de octubre de 2027",
+      "fecha": "2027-10-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 23 de octubre de 2027",
+      "fecha": "2027-10-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 24 de octubre de 2027",
+      "fecha": "2027-10-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 25 de octubre de 2027",
+      "fecha": "2027-10-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 26 de octubre de 2027",
+      "fecha": "2027-10-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 27 de octubre de 2027",
+      "fecha": "2027-10-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 28 de octubre de 2027",
+      "fecha": "2027-10-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 29 de octubre de 2027",
+      "fecha": "2027-10-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 30 de octubre de 2027",
+      "fecha": "2027-10-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 31 de octubre de 2027",
+      "fecha": "2027-10-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 1 de noviembre de 2027",
+      "fecha": "2027-11-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 2 de noviembre de 2027",
+      "fecha": "2027-11-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 3 de noviembre de 2027",
+      "fecha": "2027-11-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 4 de noviembre de 2027",
+      "fecha": "2027-11-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 5 de noviembre de 2027",
+      "fecha": "2027-11-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 6 de noviembre de 2027",
+      "fecha": "2027-11-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 7 de noviembre de 2027",
+      "fecha": "2027-11-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 8 de noviembre de 2027",
+      "fecha": "2027-11-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 9 de noviembre de 2027",
+      "fecha": "2027-11-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 10 de noviembre de 2027",
+      "fecha": "2027-11-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 11 de noviembre de 2027",
+      "fecha": "2027-11-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 12 de noviembre de 2027",
+      "fecha": "2027-11-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 13 de noviembre de 2027",
+      "fecha": "2027-11-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 14 de noviembre de 2027",
+      "fecha": "2027-11-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 15 de noviembre de 2027",
+      "fecha": "2027-11-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 16 de noviembre de 2027",
+      "fecha": "2027-11-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 17 de noviembre de 2027",
+      "fecha": "2027-11-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 18 de noviembre de 2027",
+      "fecha": "2027-11-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 19 de noviembre de 2027",
+      "fecha": "2027-11-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 20 de noviembre de 2027",
+      "fecha": "2027-11-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 21 de noviembre de 2027",
+      "fecha": "2027-11-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 22 de noviembre de 2027",
+      "fecha": "2027-11-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 23 de noviembre de 2027",
+      "fecha": "2027-11-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 24 de noviembre de 2027",
+      "fecha": "2027-11-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 25 de noviembre de 2027",
+      "fecha": "2027-11-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 26 de noviembre de 2027",
+      "fecha": "2027-11-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 27 de noviembre de 2027",
+      "fecha": "2027-11-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 28 de noviembre de 2027",
+      "fecha": "2027-11-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 29 de noviembre de 2027",
+      "fecha": "2027-11-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 30 de noviembre de 2027",
+      "fecha": "2027-11-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 1 de diciembre de 2027",
+      "fecha": "2027-12-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 2 de diciembre de 2027",
+      "fecha": "2027-12-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 3 de diciembre de 2027",
+      "fecha": "2027-12-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 4 de diciembre de 2027",
+      "fecha": "2027-12-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 5 de diciembre de 2027",
+      "fecha": "2027-12-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 6 de diciembre de 2027",
+      "fecha": "2027-12-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 7 de diciembre de 2027",
+      "fecha": "2027-12-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 8 de diciembre de 2027",
+      "fecha": "2027-12-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 9 de diciembre de 2027",
+      "fecha": "2027-12-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 10 de diciembre de 2027",
+      "fecha": "2027-12-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 11 de diciembre de 2027",
+      "fecha": "2027-12-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 12 de diciembre de 2027",
+      "fecha": "2027-12-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 13 de diciembre de 2027",
+      "fecha": "2027-12-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 14 de diciembre de 2027",
+      "fecha": "2027-12-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 15 de diciembre de 2027",
+      "fecha": "2027-12-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 16 de diciembre de 2027",
+      "fecha": "2027-12-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 17 de diciembre de 2027",
+      "fecha": "2027-12-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 18 de diciembre de 2027",
+      "fecha": "2027-12-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 19 de diciembre de 2027",
+      "fecha": "2027-12-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 20 de diciembre de 2027",
+      "fecha": "2027-12-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 21 de diciembre de 2027",
+      "fecha": "2027-12-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 22 de diciembre de 2027",
+      "fecha": "2027-12-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 23 de diciembre de 2027",
+      "fecha": "2027-12-23",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 24 de diciembre de 2027",
+      "fecha": "2027-12-24",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 25 de diciembre de 2027",
+      "fecha": "2027-12-25",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 26 de diciembre de 2027",
+      "fecha": "2027-12-26",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 27 de diciembre de 2027",
+      "fecha": "2027-12-27",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 28 de diciembre de 2027",
+      "fecha": "2027-12-28",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 29 de diciembre de 2027",
+      "fecha": "2027-12-29",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 30 de diciembre de 2027",
+      "fecha": "2027-12-30",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 31 de diciembre de 2027",
+      "fecha": "2027-12-31",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 1 de enero de 2028",
+      "fecha": "2028-01-01",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 2 de enero de 2028",
+      "fecha": "2028-01-02",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 3 de enero de 2028",
+      "fecha": "2028-01-03",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 4 de enero de 2028",
+      "fecha": "2028-01-04",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 5 de enero de 2028",
+      "fecha": "2028-01-05",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 6 de enero de 2028",
+      "fecha": "2028-01-06",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 7 de enero de 2028",
+      "fecha": "2028-01-07",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 8 de enero de 2028",
+      "fecha": "2028-01-08",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 9 de enero de 2028",
+      "fecha": "2028-01-09",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 10 de enero de 2028",
+      "fecha": "2028-01-10",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 11 de enero de 2028",
+      "fecha": "2028-01-11",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 12 de enero de 2028",
+      "fecha": "2028-01-12",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 13 de enero de 2028",
+      "fecha": "2028-01-13",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 14 de enero de 2028",
+      "fecha": "2028-01-14",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 15 de enero de 2028",
+      "fecha": "2028-01-15",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "domingo 16 de enero de 2028",
+      "fecha": "2028-01-16",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "lunes 17 de enero de 2028",
+      "fecha": "2028-01-17",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "martes 18 de enero de 2028",
+      "fecha": "2028-01-18",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "miércoles 19 de enero de 2028",
+      "fecha": "2028-01-19",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "jueves 20 de enero de 2028",
+      "fecha": "2028-01-20",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "viernes 21 de enero de 2028",
+      "fecha": "2028-01-21",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
+    },
+    {
+      "_dia": "sábado 22 de enero de 2028",
+      "fecha": "2028-01-22",
+      "titulo": "",
+      "texto": "",
+      "imagen": "",
+      "tarjeta": {
+        "mensaje": "",
+        "subtitulo": "",
+        "color": ""
+      }
     }
   ]
 }
